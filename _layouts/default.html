@@ -11,24 +11,15 @@
 </head>
 <body>
   {% assign area = page.path | split: '/' | first %}
-  {% if area == 'examples' %}{% assign area = 'docs' %}{% endif %}
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Notes &amp; documentation</span></span></a>
-    <nav class="site-switcher" aria-label="Choose a site">
-      <a href="{{ '/Thermo_notes/' | relative_url }}"{% if area == 'Thermo_notes' %} aria-current="page"{% endif %}>Thermodynamics</a>
-      <a href="{{ '/docs/' | relative_url }}"{% if area == 'docs' %} aria-current="page"{% endif %}>LabPlotLib</a>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or area == 'projects' %} aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/Thermo_notes/' | relative_url }}"{% if area == 'Thermo_notes' %} aria-current="page"{% endif %}>Notes</a>
+      <a href="https://labplotlib.github.io">LabPlotLib <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
-    {% if area == 'docs' %}
-    <div class="docs-search" data-index-url="{{ '/assets/search-index.json' | relative_url }}">
-      <label class="sr-only" for="docs-search-input">Search LabPlotLib documentation</label>
-      <input id="docs-search-input" type="search" placeholder="Search documentation..." autocomplete="off" aria-controls="docs-search-results" aria-describedby="docs-search-status">
-      <div class="search-panel" hidden>
-        <p id="docs-search-status" role="status" aria-live="polite"></p>
-        <ul id="docs-search-results"></ul>
-      </div>
-    </div>
-    {% endif %}
   </header>
 
   {% if area == 'Thermo_notes' %}
@@ -91,32 +82,21 @@
   </div>
   {% endif %}
 
-  <div class="site-layout{% if area == 'Thermo_notes' %} has-definitions{% endif %}{% if area == 'docs' or area == 'Thermo_notes' %} has-sidebar{% endif %}">
-    {% if area == 'docs' %}
-    <aside class="sidebar" aria-label="LabPlotLib navigation">
-      <p class="eyebrow">LabPlotLib</p>
-      <h2>Documentation</h2>
-      <nav aria-label="Documentation sections">
+  <div class="site-layout{% if area == 'Thermo_notes' %} has-definitions{% endif %}{% if area == 'projects' or area == 'Thermo_notes' %} has-sidebar{% endif %}">
+    {% if area == 'projects' %}
+    <aside class="sidebar" aria-label="Project navigation">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects</h2>
+      <nav aria-label="Projects">
         <ul class="nav-list">
-          {% assign doc_pages = site.pages | where_exp: "p", "p.path contains 'docs/'" | where_exp: "p", "p.name contains '.md'" | sort: 'nav_order' %}
-          {% for doc in doc_pages %}
-          <li><a href="{{ doc.url | relative_url }}"{% if doc.url == page.url %} aria-current="page"{% endif %}>{{ doc.title | escape }}</a>
-            {% if doc.url == page.url %}<ul class="page-toc" data-page-toc></ul>{% endif %}
+          {% assign project_pages = site.pages | where_exp: "p", "p.path contains 'projects/'" | where_exp: "p", "p.name contains '.md'" | sort: 'nav_order' %}
+          {% for project in project_pages %}
+          <li><a href="{{ project.url | relative_url }}"{% if project.url == page.url %} aria-current="page"{% endif %}>{{ project.nav_title | default: project.title | escape }}</a>
+            {% if project.url == page.url %}<ul class="page-toc" data-page-toc></ul>{% endif %}
           </li>
           {% endfor %}
-          <li><a href="{{ '/examples/' | relative_url }}"{% if page.path == 'examples/index.md' %} aria-current="page"{% endif %}>Examples</a>
-            <ul class="example-nav">
-              {% assign example_pages = site.pages | where_exp: "p", "p.path contains 'examples/'" | where_exp: "p", "p.name contains '.md'" | sort: 'nav_order' %}
-              {% for example in example_pages %}
-              {% unless example.name == 'index.md' %}
-              <li><a href="{{ example.url | relative_url }}"{% if example.url == page.url %} aria-current="page"{% endif %}>{{ example.title | escape }}</a></li>
-              {% endunless %}
-              {% endfor %}
-            </ul>
-          </li>
         </ul>
       </nav>
-      <a class="sidebar-external" href="https://github.com/iancullinane06/LabPlotLib">LabPlotLib on GitHub ↗</a>
     </aside>
     {% elsif area == 'Thermo_notes' %}
     <aside class="sidebar" aria-label="Thermodynamics navigation">

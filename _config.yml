@@ -1,6 +1,6 @@
 theme: jekyll-theme-minimal
 title: Ian Cullinane
-description: Thermodynamics lecture notes and LabPlotLib documentation.
+description: Software projects in machine learning, computer vision, aerospace simulation, and scientific computing.
 
 defaults:
   - scope:
