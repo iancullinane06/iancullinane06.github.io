@@ -16,8 +16,8 @@
     <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
     <nav class="site-switcher" aria-label="Primary navigation">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' or area == 'projects' %} aria-current="page"{% endif %}>Projects</a>
-      <a href="{{ '/Thermo_notes/' | relative_url }}"{% if area == 'Thermo_notes' %} aria-current="page"{% endif %}>Notes</a>
-      <a href="https://labplotlib.github.io">LabPlotLib <span aria-hidden="true">↗</span></a>
+      <a href="{{ '/Notes/' | relative_url }}"{% if area == 'Notes' or area == 'Thermo_notes' or area == 'Oscillator_notes' %} aria-current="page"{% endif %}>Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
       <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -82,7 +82,7 @@
   </div>
   {% endif %}
 
-  <div class="site-layout{% if area == 'Thermo_notes' %} has-definitions{% endif %}{% if area == 'projects' or area == 'Thermo_notes' %} has-sidebar{% endif %}">
+  <div class="site-layout{% if area == 'Thermo_notes' %} has-definitions{% endif %}{% if area == 'projects' or area == 'Thermo_notes' or area == 'Oscillator_notes' %} has-sidebar{% endif %}">
     {% if area == 'projects' %}
     <aside class="sidebar" aria-label="Project navigation">
       <p class="eyebrow">Selected work</p>
@@ -112,6 +112,25 @@
           <li><a href="{{ '/Lecture_23.pdf' | relative_url }}">Lecture 23 (PDF)</a></li>
           <li><a href="{{ '/Thermo_notes/Summary_Lectures_01-08.html' | relative_url }}"{% if page.name == 'Summary_Lectures_01-08.md' %} aria-current="page"{% endif %}>Study summary</a></li>
           <li><a href="{{ '/Thermo_notes/Thermodynamic_Cycles.html' | relative_url }}"{% if page.name == 'Thermodynamic_Cycles.md' %} aria-current="page"{% endif %}>Thermodynamic cycles</a></li>
+          <li><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}"{% if page.name == 'Thermodynamics_Quick_Reference.md' %} aria-current="page"{% endif %}>Concepts &amp; equations</a></li>
+          <li><a href="{{ '/Oscillator_notes/' | relative_url }}">Harmonic oscillators</a></li>
+        </ul>
+      </nav>
+    </aside>
+    {% elsif area == 'Oscillator_notes' %}
+    <aside class="sidebar" aria-label="Harmonic oscillator navigation">
+      <p class="eyebrow">Study notes</p>
+      <h2>Harmonic oscillators</h2>
+      <nav aria-label="Oscillator notes">
+        <ul class="nav-list">
+          <li><a href="{{ '/Oscillator_notes/' | relative_url }}"{% if page.name == 'index.md' %} aria-current="page"{% endif %}>Overview</a></li>
+          {% assign oscillator_notes = site.pages | where_exp: "p", "p.path contains 'Oscillator_notes/'" | where_exp: "p", "p.name contains '.md'" | sort: 'nav_order' %}
+          {% for note in oscillator_notes %}
+          {% unless note.name == 'index.md' %}
+          <li><a href="{{ note.url | relative_url }}"{% if note.url == page.url %} aria-current="page"{% endif %}>{{ note.nav_title | default: note.title }}</a></li>
+          {% endunless %}
+          {% endfor %}
+          <li><a href="{{ '/Thermo_notes/' | relative_url }}">Thermodynamics</a></li>
         </ul>
       </nav>
     </aside>

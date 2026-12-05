@@ -119,7 +119,7 @@ input[type="search"]::placeholder { color: var(--muted); }
 .art-rocket { position: absolute; width: 17px; height: 115px; right: 38%; top: 17%; background: linear-gradient(#e9f4ff, #7daed8); border-radius: 50% 50% 18% 18%; box-shadow: 0 0 0 1px #b8dcff, 0 0 24px #58aeff55; }
 .art-rocket::after { content: ""; position: absolute; bottom: -38px; left: 4px; width: 9px; height: 42px; background: linear-gradient(#f7ac5b, transparent); clip-path: polygon(0 0, 100% 0, 50% 100%); }
 .art-wave { position: absolute; width: 75px; height: 75px; right: 17%; top: 24%; border: 1px solid #6fb9ed88; border-radius: 50%; box-shadow: 0 0 0 12px #6fb9ed14, 0 0 0 24px #6fb9ed0b; }
-.project-art-labplotlib { background: linear-gradient(140deg, #17172d, #10232c); }
+.project-art-octopy { background: linear-gradient(140deg, #17172d, #10232c); }
 .art-chart { position: absolute; left: 13%; right: 13%; bottom: 18%; height: 62%; border-left: 1px solid #7ddac7; border-bottom: 1px solid #7ddac7; background-image: linear-gradient(#8bb7d315 1px, transparent 1px), linear-gradient(90deg, #8bb7d315 1px, transparent 1px); background-size: 20% 25%; }
 .art-chart::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(145deg, transparent 0 9%, #9ac9ff 10% 12%, transparent 13% 29%, #9ac9ff 30% 33%, transparent 34% 49%, #9ac9ff 50% 53%, transparent 54% 68%, #7ddac7 69% 72%, transparent 73%); }
 .art-plot-point { position: absolute; width: 9px; height: 9px; background: #f0c875; border: 2px solid #17172d; border-radius: 50%; box-shadow: 0 0 14px #f0c87588; }

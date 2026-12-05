@@ -7,6 +7,8 @@ title: Lecture Notes
 
 Explore the lectures and study summary below. Use the navigation on the left to move between lectures, and open the definitions tab for a quick reference.
 
+For a compact overview of assumptions, sign conventions, state functions, and the main equations, use the [thermodynamics concepts and equations reference]({{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}). For related dynamic systems, visit the [harmonic oscillator notes]({{ '/Oscillator_notes/' | relative_url }}).
+
 <label for="lecture-search">Search lecture topics and notes</label>
 <input id="lecture-search" type="search" placeholder="e.g. heat capacity" aria-controls="lecture-list" aria-describedby="lecture-search-status">
 <p id="lecture-search-status" role="status" aria-live="polite"></p>

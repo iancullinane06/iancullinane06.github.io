@@ -61,12 +61,12 @@ title: Projects
     <strong>View project <span aria-hidden="true">→</span></strong>
   </a>
 
-  <a class="project-card project-card-labplotlib" href="https://labplotlib.github.io">
-    <div class="project-art project-art-labplotlib" aria-hidden="true">
+  <a class="project-card project-card-octopy" href="https://inkfish-labs.github.io">
+    <div class="project-art project-art-octopy" aria-hidden="true">
       <span class="art-chart"></span><span class="art-plot-point point-one"></span><span class="art-plot-point point-two"></span><span class="art-plot-point point-three"></span>
     </div>
     <span class="project-type">Scientific Python toolkit</span>
-    <h2>LabPlotLib</h2>
+    <h2>OctoPy</h2>
     <p>Documentation and examples for measurements, fitting, uncertainty, and scientific plotting.</p>
     <ul class="tag-list" aria-label="Technologies">
       <li>Python</li><li>NumPy</li><li>Matplotlib</li>
@@ -80,7 +80,7 @@ title: Projects
   <div>
     <p class="eyebrow">On the side</p>
     <h2 id="notes-title">Notes &amp; reference material</h2>
-    <p>Thermodynamics lecture notes, equations, figures, and a searchable study guide.</p>
+    <p>Thermodynamics and harmonic-oscillator notes covering core concepts, equations, and worked mathematical models.</p>
   </div>
-  <a class="button" href="{{ '/Thermo_notes/' | relative_url }}">Browse notes <span aria-hidden="true">→</span></a>
+  <a class="button" href="{{ '/Notes/' | relative_url }}">Browse notes <span aria-hidden="true">→</span></a>
 </section>
