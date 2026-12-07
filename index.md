@@ -73,6 +73,21 @@ title: Projects
     </ul>
     <strong>Visit project site <span aria-hidden="true">↗</span></strong>
   </a>
+
+  <a class="project-card project-card-wikipedia" href="https://better-wikipedia.github.io">
+    <div class="project-art project-art-wikipedia" aria-hidden="true">
+      <span class="art-wikipedia-globe">W</span>
+      <span class="art-wikipedia-card art-wikipedia-card-one"></span>
+      <span class="art-wikipedia-card art-wikipedia-card-two"></span>
+    </div>
+    <span class="project-type">Web application · Knowledge</span>
+    <h2>Better Wikipedia</h2>
+    <p>A cleaner, more focused interface for reading Wikipedia and exploring related topics.</p>
+    <ul class="tag-list" aria-label="Project links">
+      <li>Wikipedia</li><li>Web</li><li>Reading experience</li>
+    </ul>
+    <strong>Visit better-wikipedia.github.io <span aria-hidden="true">↗</span></strong>
+  </a>
   </div>
 </section>
 
@@ -80,7 +95,7 @@ title: Projects
   <div>
     <p class="eyebrow">On the side</p>
     <h2 id="notes-title">Notes &amp; reference material</h2>
-    <p>Thermodynamics and harmonic-oscillator notes covering core concepts, equations, and worked mathematical models.</p>
+    <p>Mark Kennedy's lecture series alongside Ian Cullinane's thermodynamics and mechanics notes.</p>
   </div>
   <a class="button" href="{{ '/Notes/' | relative_url }}">Browse notes <span aria-hidden="true">→</span></a>
 </section>

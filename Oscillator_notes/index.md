@@ -7,16 +7,36 @@ title: Harmonic oscillators
 
 The harmonic oscillator is a model for any system whose restoring force is proportional to displacement and whose motion near a stable equilibrium is approximately linear. The same mathematics describes mass-spring systems, RLC circuits, small pendulum motion, molecular vibrations, resonators, filters, and control-system modes.
 
+<p class="notes-author-label">Ian Cullinane's mechanics notes</p>
+
 ## Note sequence
 
-1. [Free oscillators and core concepts]({{ '/Oscillator_notes/Free_Oscillators.html' | relative_url }})  
-   Equilibrium, Hooke's law, natural frequency, phase, energy, normalisation, and the undamped solution.
-2. [Damped and forced response]({{ '/Oscillator_notes/Damped_and_Forced.html' | relative_url }})  
-   Damping regimes, quality factor, forcing, resonance, transient and steady-state response, and power.
-3. [Laplace transforms and transfer functions]({{ '/Oscillator_notes/Laplace_and_Transfer_Functions.html' | relative_url }})  
-   Initial conditions, poles, impulse response, step response, transfer functions, and stability.
-4. [Impedance and mechanical-electrical analogies]({{ '/Oscillator_notes/Impedance_and_Analogies.html' | relative_url }})  
-   Mechanical and electrical impedance, series RLC systems, mobility, energy variables, and mapping between domains.
+<div class="notes-card-grid">
+  <a class="notes-card notes-card-link" href="{{ '/Oscillator_notes/Free_Oscillators.html' | relative_url }}">
+    <span class="notes-card-author">01 · Foundations</span>
+    <h3>Free oscillators</h3>
+    <p>Equilibrium, Hooke's law, natural frequency, phase, energy, normalisation, and the undamped solution.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="{{ '/Oscillator_notes/Damped_and_Forced.html' | relative_url }}">
+    <span class="notes-card-author">02 · Response</span>
+    <h3>Damped and forced response</h3>
+    <p>Damping regimes, quality factor, forcing, resonance, transient and steady-state response, and power.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="{{ '/Oscillator_notes/Laplace_and_Transfer_Functions.html' | relative_url }}">
+    <span class="notes-card-author">03 · System models</span>
+    <h3>Laplace and transfer functions</h3>
+    <p>Initial conditions, poles, impulse and step response, transfer functions, and stability.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="{{ '/Oscillator_notes/Impedance_and_Analogies.html' | relative_url }}">
+    <span class="notes-card-author">04 · Domains</span>
+    <h3>Impedance and analogies</h3>
+    <p>Mechanical and electrical impedance, series RLC systems, mobility, and mapping between domains.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+</div>
 
 ## The standard second-order model
 

@@ -70,6 +70,8 @@ input[type="search"]::placeholder { color: var(--muted); }
 .nav-list, .page-toc, .example-nav { list-style: none; padding: 0; margin: 0; }
 .nav-list > li > a { display: block; padding: .43rem .75rem; color: var(--muted); border-left: 2px solid transparent; font-size: .9rem; }
 .nav-list > li > a:hover, .nav-list > li > a[aria-current] { color: var(--accent); border-left-color: var(--accent); background: #172936; }
+.nav-section-label { margin: 1rem .75rem .35rem; color: var(--muted); font-size: .65rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.nav-section-label:first-of-type { margin-top: .5rem; }
 .page-toc { margin: .2rem 0 .6rem .8rem; padding-left: .7rem; border-left: 1px solid var(--border); }
 .page-toc a { display: block; color: var(--muted); padding: .3rem 0; font-size: .77rem; line-height: 1.35; overflow-wrap: anywhere; }
 .page-toc a:hover { color: var(--accent); }
@@ -126,6 +128,11 @@ input[type="search"]::placeholder { color: var(--muted); }
 .point-one { left: 29%; bottom: 32%; }
 .point-two { left: 52%; bottom: 48%; }
 .point-three { right: 20%; bottom: 67%; }
+.project-art-wikipedia { display: grid; place-items: center; background: radial-gradient(circle at 22% 24%, #7ddac733, transparent 30%), linear-gradient(145deg, #14241f, #101626); }
+.art-wikipedia-globe { position: relative; z-index: 2; display: grid; place-items: center; width: 105px; height: 105px; color: #e8f3f1; background: #17342f; border: 1px solid #72cdbb88; border-radius: 50%; box-shadow: 0 0 0 14px #7ddac711, 0 0 0 28px #7ddac708; font-family: Georgia, serif; font-size: 4rem; }
+.art-wikipedia-card { position: absolute; width: 72%; height: 48%; background: #f0f3ee; border: 1px solid #cbd7d4; border-radius: 5px; opacity: .2; transform: rotate(-9deg); }
+.art-wikipedia-card-one { left: 8%; top: 15%; }
+.art-wikipedia-card-two { right: 7%; bottom: 12%; transform: rotate(8deg); }
 .notes-callout { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin: 5rem 0 1rem; padding: 1.8rem 2rem; background: #101925; border: 1px solid var(--border); border-radius: 12px; }
 .notes-callout .eyebrow { margin-bottom: .4rem; }
 .notes-callout h2 { margin: 0 0 .4rem; font-size: 1.35rem; }
@@ -150,6 +157,27 @@ input[type="search"]::placeholder { color: var(--muted); }
 .home-card h2 span { float: right; color: var(--muted); }
 .home-card p { color: var(--muted); min-height: 5em; }
 .home-card strong { color: var(--accent); font-size: .85rem; }
+.notes-section-heading { align-items: center; margin-top: 3.5rem; }
+.notes-section-heading:first-child { margin-top: 1.5rem; }
+.notes-feature-card, .notes-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; color: var(--text); background: linear-gradient(145deg, var(--surface), #101923); border: 1px solid var(--border); border-radius: 11px; overflow: hidden; transition: border-color .2s, transform .2s, box-shadow .2s; }
+.notes-feature-card { min-height: 220px; }
+.notes-feature-card::before, .notes-card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--accent); opacity: .75; }
+.notes-feature-card:hover, .notes-card-link:hover { color: var(--text); border-color: #4f8f84; transform: translateY(-3px); box-shadow: 0 14px 28px #0003; }
+.notes-feature-card h3, .notes-card h3 { margin: .8rem 0 .55rem; font-size: 1.35rem; }
+.notes-feature-card p, .notes-card p { color: var(--muted); font-size: .9rem; }
+.notes-feature-card strong, .notes-card strong { margin-top: auto; color: var(--accent); font-size: .82rem; }
+.notes-feature-card strong span, .notes-card strong span { float: right; }
+.notes-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 3rem; }
+.notes-card-grid-compact { margin-bottom: 3.5rem; }
+.notes-card-author, .notes-author-label { color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.notes-author-label { margin-bottom: 1rem; }
+.notes-card-links { display: grid; gap: .65rem; margin: auto 0 0; padding: 1rem 0 0; border-top: 1px solid var(--border); list-style: none; }
+.notes-card-links a { display: flex; justify-content: space-between; gap: 1rem; font-size: .85rem; }
+.lecture-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; padding: 0; margin: 1.2rem 0 0; list-style: none; }
+.lecture-card a { display: flex; flex-direction: column; min-height: 118px; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; transition: border-color .2s, transform .2s; }
+.lecture-card a:hover { border-color: var(--accent); transform: translateY(-2px); }
+.lecture-card span { color: var(--accent); font-size: .65rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.lecture-card strong { margin-top: .65rem; color: var(--heading); font-size: .95rem; line-height: 1.4; }
 
 .definitions { position: fixed; z-index: 12; top: 50%; left: 0; }
 .definitions-toggle { display: block; padding: .8rem .45rem; color: var(--accent); background: var(--surface-raised); border: 1px solid var(--border); border-left: 0; border-radius: 0 7px 7px 0; cursor: pointer; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); font-size: .75rem; font-weight: 700; letter-spacing: .04em; }
@@ -164,8 +192,8 @@ input[type="search"]::placeholder { color: var(--muted); }
 .lecture-navigation { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
 #lecture-search { max-width: 500px; display: block; margin: .5rem 0; }
 #lecture-search-status { color: var(--muted); font-size: .85rem; }
-#lecture-list { padding-left: 1.2rem; columns: 2; }
-#lecture-list li { padding: .25rem 0; }
+#lecture-list[hidden] { display: none; }
+#lecture-list li[hidden] { display: none; }
 
 @media (max-width: 800px) {
   html { scroll-padding-top: 9rem; }
@@ -185,6 +213,7 @@ input[type="search"]::placeholder { color: var(--muted); }
   .main-content { padding-top: 2rem; }
   .definitions-panel { top: 0; }
   .project-grid { grid-template-columns: 1fr; }
+  .notes-card-grid, .lecture-card-grid { grid-template-columns: 1fr; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: .7rem; }
   .project-hero { margin-top: -2rem; }
@@ -199,7 +228,6 @@ input[type="search"]::placeholder { color: var(--muted); }
   .notes-callout { align-items: stretch; flex-direction: column; }
   .notes-callout .button { align-self: flex-start; }
   .project-actions { align-items: flex-start; flex-direction: column; }
-  #lecture-list { columns: 1; }
 }
 @media print {
   :root { color-scheme: light; }

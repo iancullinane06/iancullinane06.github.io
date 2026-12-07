@@ -77,7 +77,7 @@
         <dt><i>R</i></dt><dd>Gas constant: <i>N</i><sub>A</sub><i>k</i><sub>B</sub> ≈ 8.314 J/(mol K).</dd>
         <dt><i>N</i><sub>A</sub></dt><dd>Avogadro constant: approximately 6.022 × 10<sup>23</sup> mol<sup>−1</sup>.</dd>
       </dl>
-      <p class="definitions-more"><a href="{{ '/Thermo_notes/Summary_Lectures_01-08.html' | relative_url }}">Read the full study summary →</a></p>
+      <p class="definitions-more"><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}">Read the complete course reference →</a></p>
     </aside>
   </div>
   {% endif %}
@@ -100,26 +100,27 @@
     </aside>
     {% elsif area == 'Thermo_notes' %}
     <aside class="sidebar" aria-label="Thermodynamics navigation">
-      <p class="eyebrow">Study notes</p>
+      <p class="eyebrow">Thermodynamics</p>
       <h2>Thermodynamics</h2>
       <nav aria-label="Lecture notes">
         <ul class="nav-list">
           <li><a href="{{ '/Thermo_notes/' | relative_url }}"{% if page.name == 'index.md' %} aria-current="page"{% endif %}>Overview</a></li>
+          <li class="nav-section-label">Mark Kennedy's lectures</li>
           {% assign lectures = site.pages | where_exp: "p", "p.path contains 'Thermo_notes/Lecture '" | where_exp: "p", "p.name contains '.md'" | sort: 'nav_order' %}
           {% for lecture in lectures %}
           <li><a href="{{ lecture.url | relative_url }}"{% if lecture.url == page.url %} aria-current="page"{% endif %}>{{ lecture.name | remove: '.md' | replace: '_', ' ' }}</a></li>
           {% endfor %}
-          <li><a href="{{ '/Lecture_23.pdf' | relative_url }}">Lecture 23 (PDF)</a></li>
-          <li><a href="{{ '/Thermo_notes/Summary_Lectures_01-08.html' | relative_url }}"{% if page.name == 'Summary_Lectures_01-08.md' %} aria-current="page"{% endif %}>Study summary</a></li>
+          <li class="nav-section-label">Ian Cullinane's notes</li>
           <li><a href="{{ '/Thermo_notes/Thermodynamic_Cycles.html' | relative_url }}"{% if page.name == 'Thermodynamic_Cycles.md' %} aria-current="page"{% endif %}>Thermodynamic cycles</a></li>
-          <li><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}"{% if page.name == 'Thermodynamics_Quick_Reference.md' %} aria-current="page"{% endif %}>Concepts &amp; equations</a></li>
+          <li><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}"{% if page.name == 'Thermodynamics_Quick_Reference.md' %} aria-current="page"{% endif %}>Complete reference</a></li>
+          <li class="nav-section-label">Ian Cullinane's mechanics</li>
           <li><a href="{{ '/Oscillator_notes/' | relative_url }}">Harmonic oscillators</a></li>
         </ul>
       </nav>
     </aside>
     {% elsif area == 'Oscillator_notes' %}
     <aside class="sidebar" aria-label="Harmonic oscillator navigation">
-      <p class="eyebrow">Study notes</p>
+      <p class="eyebrow">Ian Cullinane's notes</p>
       <h2>Harmonic oscillators</h2>
       <nav aria-label="Oscillator notes">
         <ul class="nav-list">
