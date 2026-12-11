@@ -61,6 +61,138 @@ window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [
 
 <h1 id="multivariable-calculus-quick-reference">Multivariable calculus quick reference</h1>
 
+<h1 id="notation">Notation</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symbol</th>
+      <th>Meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>$\mathbf r(t)=(x(t),y(t),z(t))$</td>
+      <td>Parametric curve</td>
+    </tr>
+    <tr>
+      <td>$\mathbf R(u,v)$</td>
+      <td>Parametric surface</td>
+    </tr>
+    <tr>
+      <td>$f_x,f_y$</td>
+      <td>Partial derivatives of $f$</td>
+    </tr>
+    <tr>
+      <td>$\nabla f$</td>
+      <td>Gradient of a scalar field</td>
+    </tr>
+    <tr>
+      <td>$\nabla\cdot\mathbf F$</td>
+      <td>Divergence of a vector field</td>
+    </tr>
+    <tr>
+      <td>$\nabla\times\mathbf F$</td>
+      <td>Curl of a vector field</td>
+    </tr>
+    <tr>
+      <td>$D$</td>
+      <td>Planar region</td>
+    </tr>
+    <tr>
+      <td>$E$</td>
+      <td>Solid region in $\mathbb R^3$</td>
+    </tr>
+    <tr>
+      <td>$S$</td>
+      <td>Surface</td>
+    </tr>
+    <tr>
+      <td>$C$ or $\partial D$</td>
+      <td>Curve, often the boundary of a region</td>
+    </tr>
+    <tr>
+      <td>$\partial S$ or $\partial E$</td>
+      <td>Boundary of a surface or solid</td>
+    </tr>
+    <tr>
+      <td>$dS$</td>
+      <td>Scalar surface-area element</td>
+    </tr>
+    <tr>
+      <td>$d\mathbf S=\mathbf n\,dS$</td>
+      <td>Oriented vector surface element</td>
+    </tr>
+    <tr>
+      <td>$\mathbf T$</td>
+      <td>Unit tangent vector</td>
+    </tr>
+    <tr>
+      <td>$\mathbf n$</td>
+      <td>Unit normal vector</td>
+    </tr>
+  </tbody>
+</table>
+
+<h1 id="vectors-and-geometry">Vectors and geometry</h1>
+
+<p>For $\mathbf a=\langle a_1,a_2,a_3\rangle$ and
+$\mathbf b=\langle b_1,b_2,b_3\rangle$:</p>
+
+\[\mathbf a\cdot\mathbf b
+=a_1b_1+a_2b_2+a_3b_3
+=\|\mathbf a\|\,\|\mathbf b\|\cos\theta.\]
+
+\[\mathbf a\times\mathbf b
+=
+\begin{vmatrix}
+\mathbf i&amp;\mathbf j&amp;\mathbf k\\
+a_1&amp;a_2&amp;a_3\\
+b_1&amp;b_2&amp;b_3
+\end{vmatrix},
+\qquad
+\|\mathbf a\times\mathbf b\|
+=\|\mathbf a\|\,\|\mathbf b\|\sin\theta.\]
+
+<ul>
+  <li>$\mathbf a\perp\mathbf b$ exactly when $\mathbf a\cdot\mathbf b=0$.</li>
+  <li>$\mathbf a\parallel\mathbf b$ exactly when $\mathbf a\times\mathbf b=\mathbf 0$
+(provided neither vector is zero).</li>
+  <li>$\operatorname{proj}_{\mathbf b}\mathbf a
+=(\mathbf a\cdot\mathbf b)\,\mathbf b/|\mathbf b|^2$.</li>
+  <li>The component of $\mathbf a$ along $\mathbf b$ is
+$(\mathbf a\cdot\mathbf b)/|\mathbf b|$.</li>
+</ul>
+
+<h2 id="lines-planes-and-distances">Lines, planes, and distances</h2>
+
+<p>A line through $\mathbf r_0$ parallel to $\mathbf v$ is</p>
+
+\[\mathbf r(t)=\mathbf r_0+t\mathbf v.\]
+
+<p>A plane through $\mathbf r_0$ with normal $\mathbf n=\langle A,B,C\rangle$ is</p>
+
+\[\mathbf n\cdot(\mathbf r-\mathbf r_0)=0,
+\qquad
+A(x-x_0)+B(y-y_0)+C(z-z_0)=0.\]
+
+<p>Distance from $P$ to the plane $Ax+By+Cz+D=0$:</p>
+
+\[d=\frac{|Ax_P+By_P+Cz_P+D|}{\sqrt{A^2+B^2+C^2}}.\]
+
+<p>Distance from a point $P$ to a line $\mathbf r=\mathbf r_0+t\mathbf v$:</p>
+
+\[d=\frac{\|(\overrightarrow{P_0P})\times\mathbf v\|}{\|\mathbf v\|}.\]
+
+<p>The scalar triple product</p>
+
+\[\mathbf a\cdot(\mathbf b\times\mathbf c)\]
+
+<p>is the signed volume of the parallelepiped spanned by the three vectors. Its
+absolute value is the volume.</p>
+
+<h1 id="compact-formula-summary">Compact formula summary</h1>
+
 \[\nabla f=\langle f_x,f_y,f_z\rangle,
 \qquad
 \nabla\cdot\mathbf F=P_x+Q_y+R_z.\]
