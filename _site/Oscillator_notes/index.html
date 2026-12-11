@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Harmonic oscillators | Ian Cullinane</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Harmonic oscillators" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<meta name="twitter:description" property="og:description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<link rel="canonical" href="http://localhost:4000/Oscillator_notes/" />
+<meta property="og:url" content="http://localhost:4000/Oscillator_notes/" />
+<meta property="og:site_name" content="Ian Cullinane" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Harmonic oscillators" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Software projects in machine learning, computer vision, aerospace simulation, and scientific computing.","headline":"Harmonic oscillators","url":"http://localhost:4000/Oscillator_notes/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="/">Projects</a>
+      <a href="/Notes/" aria-current="page">Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  
+
+  <div class="site-layout has-sidebar">
+    
+    <aside class="sidebar" aria-label="Harmonic oscillator navigation">
+      <p class="eyebrow">Ian Cullinane's notes</p>
+      <h2>Harmonic oscillators</h2>
+      <nav aria-label="Oscillator notes">
+        <ul class="nav-list">
+          <li><a href="/Oscillator_notes/" aria-current="page">Overview</a></li>
+          
+          
+          
+          
+          
+          <li><a href="/Oscillator_notes/Free_Oscillators.html">Free oscillators</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Damped_and_Forced.html">Damped and forced</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Laplace_and_Transfer_Functions.html">Laplace transforms</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Impedance_and_Analogies.html">Impedance and analogies</a></li>
+          
+          
+          <li><a href="/Thermo_notes/">Thermodynamics</a></li>
+        </ul>
+      </nav>
+    </aside>
+    
+
+    <main id="main-content" class="main-content">
+      <script>
+window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<h1 id="harmonic-oscillator-notes">Harmonic oscillator notes</h1>
+
+<p>The harmonic oscillator is a model for any system whose restoring force is proportional to displacement and whose motion near a stable equilibrium is approximately linear. The same mathematics describes mass-spring systems, RLC circuits, small pendulum motion, molecular vibrations, resonators, filters, and control-system modes.</p>
+
+<p class="notes-author-label">Ian Cullinane's mechanics notes</p>
+
+<h2 id="note-sequence">Note sequence</h2>
+
+<div class="notes-card-grid">
+  <a class="notes-card notes-card-link" href="/Oscillator_notes/Free_Oscillators.html">
+    <span class="notes-card-author">01 · Foundations</span>
+    <h3>Free oscillators</h3>
+    <p>Equilibrium, Hooke's law, natural frequency, phase, energy, normalisation, and the undamped solution.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="/Oscillator_notes/Damped_and_Forced.html">
+    <span class="notes-card-author">02 · Response</span>
+    <h3>Damped and forced response</h3>
+    <p>Damping regimes, quality factor, forcing, resonance, transient and steady-state response, and power.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="/Oscillator_notes/Laplace_and_Transfer_Functions.html">
+    <span class="notes-card-author">03 · System models</span>
+    <h3>Laplace and transfer functions</h3>
+    <p>Initial conditions, poles, impulse and step response, transfer functions, and stability.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+  <a class="notes-card notes-card-link" href="/Oscillator_notes/Impedance_and_Analogies.html">
+    <span class="notes-card-author">04 · Domains</span>
+    <h3>Impedance and analogies</h3>
+    <p>Mechanical and electrical impedance, series RLC systems, mobility, and mapping between domains.</p>
+    <strong>Read note <span aria-hidden="true">→</span></strong>
+  </a>
+</div>
+
+<h2 id="the-standard-second-order-model">The standard second-order model</h2>
+
+<p>With displacement $x(t)$, mass $m$, viscous damping $b$, stiffness $k$, and applied force $f(t)$,</p>
+
+\[m\ddot{x}+b\dot{x}+kx=f(t).\]
+
+<p>Dividing by $m$ gives</p>
+
+\[\ddot{x}+2\zeta\omega_n\dot{x}+\omega_n^2x=\frac{f(t)}{m},
+\qquad
+\omega_n=\sqrt{\frac{k}{m}},
+\qquad
+\zeta=\frac{b}{2\sqrt{km}}.\]
+
+<p>The undamped equation $\zeta=0$ is the simple harmonic oscillator. Real structures and circuits also contain damping, forcing, constraints, and sometimes nonlinear stiffness. The linear model is most reliable for small perturbations about equilibrium.</p>
+
+<h2 id="essential-frequency-quantities">Essential frequency quantities</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symbol</th>
+      <th>Meaning</th>
+      <th>Units</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>$\omega_n$</td>
+      <td>Undamped natural angular frequency</td>
+      <td>rad/s</td>
+    </tr>
+    <tr>
+      <td>$f_n$</td>
+      <td>Natural frequency, $\omega_n/(2\pi)$</td>
+      <td>Hz</td>
+    </tr>
+    <tr>
+      <td>$\omega_d$</td>
+      <td>Damped natural angular frequency</td>
+      <td>rad/s</td>
+    </tr>
+    <tr>
+      <td>$\zeta$</td>
+      <td>Damping ratio</td>
+      <td>dimensionless</td>
+    </tr>
+    <tr>
+      <td>$Q$</td>
+      <td>Quality factor, approximately $1/(2\zeta)$ for a lightly damped resonator</td>
+      <td>dimensionless</td>
+    </tr>
+    <tr>
+      <td>$\tau$</td>
+      <td>Envelope time constant, $1/(\zeta\omega_n)$</td>
+      <td>s</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="domain-checklist">Domain checklist</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Question</th>
+      <th>Most useful representation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>What is the motion for given initial displacement and velocity?</td>
+      <td>Time-domain homogeneous solution</td>
+    </tr>
+    <tr>
+      <td>What happens after sinusoidal forcing has settled?</td>
+      <td>Phasors and frequency-response function</td>
+    </tr>
+    <tr>
+      <td>How do forcing and initial conditions combine?</td>
+      <td>Laplace transform</td>
+    </tr>
+    <tr>
+      <td>Which frequencies are passed, rejected, or amplified?</td>
+      <td>Bode magnitude and phase</td>
+    </tr>
+    <tr>
+      <td>How do mechanical and electrical systems correspond?</td>
+      <td>Transfer function or impedance analogy</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+<nav class="lecture-navigation" aria-label="Notes navigation">
+  <a href="/Oscillator_notes/">Oscillator contents</a>
+  <a href="/Notes/">All notes</a>
+</nav>
+
+      <footer class="site-footer">Hosted on GitHub Pages <span>·</span> <a href="https://github.com/iancullinane06">GitHub</a></footer>
+    </main>
+  </div>
+</body>
+</html>

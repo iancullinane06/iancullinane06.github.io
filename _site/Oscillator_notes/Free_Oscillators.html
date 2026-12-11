@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Free oscillators and core concepts | Ian Cullinane</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Free oscillators and core concepts" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<meta name="twitter:description" property="og:description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<link rel="canonical" href="http://localhost:4000/Oscillator_notes/Free_Oscillators.html" />
+<meta property="og:url" content="http://localhost:4000/Oscillator_notes/Free_Oscillators.html" />
+<meta property="og:site_name" content="Ian Cullinane" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Free oscillators and core concepts" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Software projects in machine learning, computer vision, aerospace simulation, and scientific computing.","headline":"Free oscillators and core concepts","url":"http://localhost:4000/Oscillator_notes/Free_Oscillators.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="/">Projects</a>
+      <a href="/Notes/" aria-current="page">Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  
+
+  <div class="site-layout has-sidebar">
+    
+    <aside class="sidebar" aria-label="Harmonic oscillator navigation">
+      <p class="eyebrow">Ian Cullinane's notes</p>
+      <h2>Harmonic oscillators</h2>
+      <nav aria-label="Oscillator notes">
+        <ul class="nav-list">
+          <li><a href="/Oscillator_notes/">Overview</a></li>
+          
+          
+          
+          
+          
+          <li><a href="/Oscillator_notes/Free_Oscillators.html" aria-current="page">Free oscillators</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Damped_and_Forced.html">Damped and forced</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Laplace_and_Transfer_Functions.html">Laplace transforms</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Impedance_and_Analogies.html">Impedance and analogies</a></li>
+          
+          
+          <li><a href="/Thermo_notes/">Thermodynamics</a></li>
+        </ul>
+      </nav>
+    </aside>
+    
+
+    <main id="main-content" class="main-content">
+      <script>
+window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<h1 id="topics">Topics</h1>
+
+<ul>
+  <li>Equilibrium and restoring force</li>
+  <li>Simple harmonic motion</li>
+  <li>Initial conditions and phase</li>
+  <li>Energy of the oscillator</li>
+  <li>Linearisation and quantum analogue</li>
+</ul>
+
+<h1 id="restoring-force-and-equilibrium">Restoring force and equilibrium</h1>
+
+<p>A position $x_{\rm eq}$ is a stable equilibrium if a displacement creates a force directed back toward it. For a mass-spring system measured from equilibrium,</p>
+
+\[F_{\rm spring}=-kx.\]
+
+<p>Hooke’s law and Newton’s second law give</p>
+
+\[m\ddot{x}=-kx,
+\qquad
+\ddot{x}+\omega_n^2x=0,
+\qquad
+\omega_n=\sqrt{\frac{k}{m}}.\]
+
+<p>The natural period and frequency are</p>
+
+\[T_n=\frac{2\pi}{\omega_n}=2\pi\sqrt{\frac{m}{k}},
+\qquad
+f_n=\frac{1}{2\pi}\sqrt{\frac{k}{m}}.\]
+
+<p>Increasing $k$ raises the natural frequency; increasing $m$ lowers it.</p>
+
+<h1 id="general-free-undamped-solution">General free, undamped solution</h1>
+
+<p>The solution is equivalent to either trigonometric form</p>
+
+\[x(t)=A\cos(\omega_nt)+B\sin(\omega_nt)
+=C\cos(\omega_nt-\phi).\]
+
+<p>For $x(0)=x_0$ and $\dot{x}(0)=v_0$,</p>
+
+\[x(t)=x_0\cos(\omega_nt)+\frac{v_0}{\omega_n}\sin(\omega_nt).\]
+
+<p>Its amplitude and phase are</p>
+
+\[C=\sqrt{x_0^2+\left(\frac{v_0}{\omega_n}\right)^2},
+\qquad
+\phi=\tan^{-1}\left(\frac{v_0}{\omega_nx_0}\right),\]
+
+<p>where $\phi$ must be selected in the correct quadrant. Thus initial conditions determine only amplitude and phase; they do not alter the natural frequency of a linear oscillator.</p>
+
+<h1 id="velocity-acceleration-and-phase">Velocity, acceleration, and phase</h1>
+
+<p>Differentiating $x=C\cos(\omega_nt-\phi)$ gives</p>
+
+\[\dot{x}=-C\omega_n\sin(\omega_nt-\phi),
+\qquad
+\ddot{x}=-C\omega_n^2\cos(\omega_nt-\phi)=-\omega_n^2x.\]
+
+<p>Velocity is $90^\circ$ out of phase with displacement. Acceleration is proportional and opposite to displacement, which is the defining kinematic property of simple harmonic motion.</p>
+
+<h1 id="energy">Energy</h1>
+
+<p>For a spring-mass oscillator,</p>
+
+\[E=K+U=\frac{1}{2}m\dot{x}^{\,2}+\frac{1}{2}kx^2.\]
+
+<p>Substitution of the free solution shows</p>
+
+\[E=\frac{1}{2}kC^2=\frac{1}{2}m\omega_n^2C^2.\]
+
+<p>The total energy is constant in an undamped, unforced system. Maximum kinetic energy occurs at $x=0$, while maximum spring energy occurs at the turning points.</p>
+
+<p>For systems with damping or external forcing,</p>
+
+\[\frac{{\rm d}E}{{\rm d}t}
+=-b\dot{x}^{\,2}+f(t)\dot{x}.\]
+
+<p>The first term removes mechanical energy and the second is the instantaneous power supplied to the system.</p>
+
+<h1 id="displacement-from-an-equilibrium-point">Displacement from an equilibrium point</h1>
+
+<p>Equilibrium is determined by the static balance of forces. If a constant force $F_0$ acts on a spring-mass system, set</p>
+
+\[x_{\rm eq}=\frac{F_0}{k}.\]
+
+<p>Writing $y=x-x_{\rm eq}$ removes the constant and gives the homogeneous equation</p>
+
+\[m\ddot{y}+ky=0.\]
+
+<p>This shift is important in practical systems because static loads change the equilibrium but not the linear natural frequency around it.</p>
+
+<h1 id="linearisation-near-equilibrium">Linearisation near equilibrium</h1>
+
+<p>For a particle with potential $V(x)$,</p>
+
+\[m\ddot{x}=-\frac{{\rm d}V}{{\rm d}x}.\]
+
+<p>At a stable equilibrium $x_{\rm eq}$, $V’(x_{\rm eq})=0$ and $V’‘(x_{\rm eq})&gt;0$. With $y=x-x_{\rm eq}$, a Taylor expansion gives</p>
+
+\[m\ddot{y}=-V''(x_{\rm eq})y+\mathcal O(y^2),\]
+
+<p>so the small-motion model is</p>
+
+\[\omega_n^2=\frac{V''(x_{\rm eq})}{m}.\]
+
+<p>This is why oscillators appear throughout physics: almost any smooth stable potential is approximately quadratic near a minimum.</p>
+
+<h1 id="common-oscillator-examples">Common oscillator examples</h1>
+
+<h2 id="small-angle-pendulum">Small-angle pendulum</h2>
+
+<p>For a point mass on a massless rod of length $\ell$,</p>
+
+\[\ddot{\theta}+\frac{g}{\ell}\sin\theta=0.\]
+
+<p>For $\lvert\theta\rvert\ll 1$, $\sin\theta\approx\theta$, giving</p>
+
+\[\omega_n=\sqrt{\frac{g}{\ell}}.\]
+
+<h2 id="ideal-lc-circuit">Ideal LC circuit</h2>
+
+<p>For a charge $q$ in an ideal series LC circuit,</p>
+
+\[L\ddot{q}+\frac{1}{C}q=0,
+\qquad
+\omega_n=\frac{1}{\sqrt{LC}}.\]
+
+<p>The inductor plays the inertia role and the capacitor plays the stiffness role.</p>
+
+<h1 id="quantum-harmonic-oscillator">Quantum harmonic oscillator</h1>
+
+<p>The corresponding quantum Hamiltonian is</p>
+
+\[\hat H=\frac{\hat p^{\,2}}{2m}+\frac{1}{2}m\omega^2\hat x^{\,2}.\]
+
+<p>Its energy levels are</p>
+
+\[E_n=\hbar\omega\left(n+\frac{1}{2}\right),
+\qquad n=0,1,2,\ldots\]
+
+<p>and adjacent levels are separated by $\hbar\omega$. The nonzero ground-state energy $\tfrac12\hbar\omega$ follows from the uncertainty-principle-compatible kinetic and potential contributions.</p>
+
+
+
+<nav class="lecture-navigation" aria-label="Notes navigation">
+  <a href="/Oscillator_notes/">Oscillator contents</a>
+  <a href="/Notes/">All notes</a>
+</nav>
+
+      <footer class="site-footer">Hosted on GitHub Pages <span>·</span> <a href="https://github.com/iancullinane06">GitHub</a></footer>
+    </main>
+  </div>
+</body>
+</html>

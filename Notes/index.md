@@ -35,6 +35,15 @@ Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics
 
   <div class="notes-card-grid">
     <article class="notes-card">
+      <span class="notes-card-author">Mathematics</span>
+      <h3>Multivariable calculus reference</h3>
+      <p>Quick formulas and theorems for optimization, integration, coordinate changes, line and surface integrals, Green, Stokes, and divergence.</p>
+      <ul class="notes-card-links">
+        <li><a href="{{ '/Notes/Multivariable_Calculus_Quick_Reference.html' | relative_url }}">Open the quick reference <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </article>
+
+    <article class="notes-card">
       <span class="notes-card-author">Thermodynamics</span>
       <h3>Ian's thermodynamics notes</h3>
       <p>Compact concepts and equations alongside a focused treatment of ideal thermodynamic cycles.</p>
@@ -58,6 +67,8 @@ Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics
 ## How to use the notes
 
 - Use **Mark Kennedy's lecture sequence** for the original course material.
+- Use **multivariable calculus** for a condensed formula sheet on derivatives,
+  optimization, integration, coordinate changes, and vector-calculus theorems.
 - Start with the **thermodynamics concepts reference** for definitions and sign conventions.
 - Use **mechanics** for oscillators, transient response, and mechanical-electrical analogues.
 

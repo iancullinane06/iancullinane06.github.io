@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Laplace transforms and transfer functions | Ian Cullinane</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Laplace transforms and transfer functions" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<meta name="twitter:description" property="og:description" content="Software projects in machine learning, computer vision, aerospace simulation, and scientific computing." />
+<link rel="canonical" href="http://localhost:4000/Oscillator_notes/Laplace_and_Transfer_Functions.html" />
+<meta property="og:url" content="http://localhost:4000/Oscillator_notes/Laplace_and_Transfer_Functions.html" />
+<meta property="og:site_name" content="Ian Cullinane" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Laplace transforms and transfer functions" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Software projects in machine learning, computer vision, aerospace simulation, and scientific computing.","headline":"Laplace transforms and transfer functions","url":"http://localhost:4000/Oscillator_notes/Laplace_and_Transfer_Functions.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="/">Projects</a>
+      <a href="/Notes/" aria-current="page">Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  
+
+  <div class="site-layout has-sidebar">
+    
+    <aside class="sidebar" aria-label="Harmonic oscillator navigation">
+      <p class="eyebrow">Ian Cullinane's notes</p>
+      <h2>Harmonic oscillators</h2>
+      <nav aria-label="Oscillator notes">
+        <ul class="nav-list">
+          <li><a href="/Oscillator_notes/">Overview</a></li>
+          
+          
+          
+          
+          
+          <li><a href="/Oscillator_notes/Free_Oscillators.html">Free oscillators</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Damped_and_Forced.html">Damped and forced</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Laplace_and_Transfer_Functions.html" aria-current="page">Laplace transforms</a></li>
+          
+          
+          
+          <li><a href="/Oscillator_notes/Impedance_and_Analogies.html">Impedance and analogies</a></li>
+          
+          
+          <li><a href="/Thermo_notes/">Thermodynamics</a></li>
+        </ul>
+      </nav>
+    </aside>
+    
+
+    <main id="main-content" class="main-content">
+      <script>
+window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<h1 id="topics">Topics</h1>
+
+<ul>
+  <li>Transforming differential equations</li>
+  <li>Initial-condition response</li>
+  <li>Transfer functions and poles</li>
+  <li>Impulse, step, and ramp response</li>
+  <li>Stability and final values</li>
+</ul>
+
+<h1 id="laplace-transform">Laplace transform</h1>
+
+<p>For causal signals, the unilateral Laplace transform is</p>
+
+\[\mathcal L\{x(t)\}=X(s)=\int_{0^-}^{\infty}x(t)e^{-st}\,{\rm d}t.\]
+
+<p>Differentiation becomes algebra:</p>
+
+\[\mathcal L\{\dot{x}\}=sX(s)-x(0^-),\]
+
+\[\mathcal L\{\ddot{x}\}=s^2X(s)-sx(0^-)-\dot{x}(0^-).\]
+
+<h1 id="second-order-oscillator-in-the-laplace-domain">Second-order oscillator in the Laplace domain</h1>
+
+<p>Transforming</p>
+
+\[m\ddot{x}+b\dot{x}+kx=f(t)\]
+
+<p>gives</p>
+
+\[(ms^2+bs+k)X(s)
+=F(s)+m(sx_0+v_0)+bx_0,\]
+
+<p>for $x(0^-)=x_0$ and $\dot{x}(0^-)=v_0$. Therefore</p>
+
+\[X(s)=
+\underbrace{\frac{F(s)}{ms^2+bs+k}}_{\text{forced response}}
++
+\underbrace{\frac{msx_0+mv_0+bx_0}{ms^2+bs+k}}_{\text{initial-condition response}}.\]
+
+<p>The transformed response separates initial-state dynamics from the external input.</p>
+
+<h1 id="transfer-function">Transfer function</h1>
+
+<p>With zero initial conditions, the force-to-displacement transfer function is</p>
+
+\[H(s)=\frac{X(s)}{F(s)}
+=\frac{1}{ms^2+bs+k}.\]
+
+<p>Equivalently,</p>
+
+\[H(s)=\frac{1/m}{s^2+2\zeta\omega_ns+\omega_n^2}.\]
+
+<p>Useful related transfer functions are</p>
+
+\[\frac{V(s)}{F(s)}=sH(s),
+\qquad
+\frac{A(s)}{F(s)}=s^2H(s),\]
+
+<p>where $V(s)=sX(s)$ and $A(s)=s^2X(s)$ under zero initial conditions.</p>
+
+<h1 id="poles-damping-and-impulse-response">Poles, damping, and impulse response</h1>
+
+<p>The poles are the roots of</p>
+
+\[ms^2+bs+k=0.\]
+
+<p>For the underdamped case,</p>
+
+\[p_{1,2}=-\zeta\omega_n\pm j\omega_d,
+\qquad
+\omega_d=\omega_n\sqrt{1-\zeta^2}.\]
+
+<p>The impulse $f(t)=\delta(t)$ has $F(s)=1$, so the displacement impulse response is</p>
+
+\[h(t)=\frac{1}{m\omega_d}e^{-\zeta\omega_nt}\sin(\omega_dt),
+\qquad 0&lt;\zeta&lt;1.\]
+
+<p>The real part $-\zeta\omega_n$ sets decay and the imaginary part $\omega_d$ sets the oscillation frequency.</p>
+
+<h1 id="common-inputs">Common inputs</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Input</th>
+      <th>$F(s)$</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Unit impulse $\delta(t)$</td>
+      <td>$1$</td>
+      <td>Fundamental system response $h(t)$</td>
+    </tr>
+    <tr>
+      <td>Unit step $u(t)$</td>
+      <td>$1/s$</td>
+      <td>Constant force switched on at $t=0$</td>
+    </tr>
+    <tr>
+      <td>Ramp $t u(t)$</td>
+      <td>$1/s^2$</td>
+      <td>Force increasing linearly</td>
+    </tr>
+    <tr>
+      <td>Sine $\sin(\omega t)$</td>
+      <td>$\omega/(s^2+\omega^2)$</td>
+      <td>Sinusoidal forcing</td>
+    </tr>
+    <tr>
+      <td>Cosine $\cos(\omega t)$</td>
+      <td>$s/(s^2+\omega^2)$</td>
+      <td>Sinusoidal forcing</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>For a unit step force, zero initial conditions give</p>
+
+\[X(s)=\frac{1}{s(ms^2+bs+k)}.\]
+
+<p>The final-value theorem, where applicable, gives</p>
+
+\[\lim_{t\to\infty}x(t)=\lim_{s\to0}sX(s)=\frac{1}{k}.\]
+
+<p>The damped system therefore settles to the static extension $1/k$.</p>
+
+<h1 id="time-response-from-partial-fractions">Time response from partial fractions</h1>
+
+<p>An arbitrary Laplace response can be expressed as</p>
+
+\[X(s)=X_h(s)+X_p(s).\]
+
+<p>The homogeneous denominator poles create natural modes. Input-dependent poles create particular responses. In the underdamped oscillator, complex-conjugate poles produce decaying sine and cosine terms, while real poles correspond to exponential transients.</p>
+
+<p>For a series RLC circuit driven by a voltage source,</p>
+
+\[\frac{Q(s)}{V(s)}
+=\frac{1}{Ls^2+Rs+1/C}.\]
+
+<p>Its pole geometry obeys the same rules after identifying $m\leftrightarrow L$, $b\leftrightarrow R$, and $k\leftrightarrow1/C$.</p>
+
+<h1 id="frequency-response-from-a-transfer-function">Frequency response from a transfer function</h1>
+
+<p>For a stable linear system, its steady-state sinusoidal response follows from</p>
+
+\[H(j\omega)=H(s)\big\rvert_{s=j\omega}.\]
+
+<p>For the oscillator,</p>
+
+\[H(j\omega)=\frac{1}{k-m\omega^2+j\omega b}.\]
+
+<p>The output sinusoid has magnitude $\lvert H(j\omega)\rvert$ times the input magnitude and phase shifted by $\arg H(j\omega)$.</p>
+
+<h1 id="stability-criteria">Stability criteria</h1>
+
+<p>A continuous-time LTI system is bounded-input bounded-output stable if its transfer-function poles are in the open left half-plane:</p>
+
+\[\operatorname{Re}(p_i)&lt;0.\]
+
+<p>The passive oscillator with $m&gt;0$, $b&gt;0$, and $k&gt;0$ satisfies this requirement. If $b=0$, poles lie on the imaginary axis and the system is marginal rather than asymptotically stable. If $k&lt;0$ in the simplified linear model, one pole lies in the right half-plane and equilibrium is unstable.</p>
+
+<h1 id="convolution-and-superposition">Convolution and superposition</h1>
+
+<p>For zero initial conditions,</p>
+
+\[x(t)=(h*f)(t)=\int_0^t h(t-\tau)f(\tau)\,{\rm d}\tau.\]
+
+<p>This expresses the response to an arbitrary force as a weighted superposition of impulse responses. It is the time-domain counterpart of multiplication in the Laplace domain, $X(s)=H(s)F(s)$.</p>
+
+<h1 id="laplace-domain-workflow">Laplace-domain workflow</h1>
+
+<ol>
+  <li>Write the differential equation and sign conventions.</li>
+  <li>Specify the initial displacement and velocity.</li>
+  <li>Transform the equation term by term.</li>
+  <li>Solve algebraically for $X(s)$.</li>
+  <li>Factor or complete the square in the denominator.</li>
+  <li>Use partial fractions and inverse-transform tables.</li>
+  <li>Check dimensions, static limits, initial values, and pole locations.</li>
+</ol>
+
+
+
+<nav class="lecture-navigation" aria-label="Notes navigation">
+  <a href="/Oscillator_notes/">Oscillator contents</a>
+  <a href="/Notes/">All notes</a>
+</nav>
+
+      <footer class="site-footer">Hosted on GitHub Pages <span>·</span> <a href="https://github.com/iancullinane06">GitHub</a></footer>
+    </main>
+  </div>
+</body>
+</html>

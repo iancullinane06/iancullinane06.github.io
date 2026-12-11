@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Artemis II simulations | Ian Cullinane</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Artemis II simulations" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Two-dimensional flow, nozzle, and ascent simulations inspired by Artemis II." />
+<meta name="twitter:description" property="og:description" content="Two-dimensional flow, nozzle, and ascent simulations inspired by Artemis II." />
+<link rel="canonical" href="http://localhost:4000/projects/artemis-ii-simulations.html" />
+<meta property="og:url" content="http://localhost:4000/projects/artemis-ii-simulations.html" />
+<meta property="og:site_name" content="Ian Cullinane" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Artemis II simulations" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Two-dimensional flow, nozzle, and ascent simulations inspired by Artemis II.","headline":"Artemis II simulations","url":"http://localhost:4000/projects/artemis-ii-simulations.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="/" aria-current="page">Projects</a>
+      <a href="/Notes/">Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  
+
+  <div class="site-layout has-sidebar">
+    
+    <aside class="sidebar" aria-label="Project navigation">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects</h2>
+      <nav aria-label="Projects">
+        <ul class="nav-list">
+          
+          
+          <li><a href="/projects/ecolytix.html">Ecolytix</a>
+            
+          </li>
+          
+          <li><a href="/projects/zenith.html">Zenith</a>
+            
+          </li>
+          
+          <li><a href="/projects/artemis-ii-simulations.html" aria-current="page">Artemis II simulations</a>
+            <ul class="page-toc" data-page-toc></ul>
+          </li>
+          
+        </ul>
+      </nav>
+    </aside>
+    
+
+    <main id="main-content" class="main-content">
+      <div class="project-hero project-hero-artemis">
+  <p class="eyebrow">CFD · Aerospace simulation</p>
+  <h1>Artemis II simulations</h1>
+  <p class="project-lede">A collection of Python models for studying rocket ascent, aerodynamic drag, wake formation, and compressible flow.</p>
+  <div class="project-actions">
+    <a class="button button-primary" href="https://github.com/iancullinane06/Fluid-Syms-Artemis-II">View repository <span aria-hidden="true">↗</span></a>
+    <span class="project-status">Experimental educational simulations</span>
+  </div>
+</div>
+
+<h2 id="overview">Overview</h2>
+
+<p>The project contains three related simulations: a rocket-frame flow visualiser,
+a converging-diverging nozzle model, and a one-dimensional ascent and drag
+comparison. The shared solver and visualisation code connects numerical methods
+with animation and analysis rather than treating each as an isolated plot.</p>
+
+<h2 id="simulation-set">Simulation set</h2>
+
+<div class="feature-grid">
+  <section>
+    <span class="feature-number">01</span>
+    <h3>Rocket flow</h3>
+    <p>An Artemis-inspired rocket scenario updates the relative freestream around a moving body and renders flow, wake, pressure, and drag behaviour.</p>
+  </section>
+  <section>
+    <span class="feature-number">02</span>
+    <h3>Nozzle flow</h3>
+    <p>A compressible converging-diverging nozzle case visualises Mach, pressure, density, and temperature structure.</p>
+  </section>
+  <section>
+    <span class="feature-number">03</span>
+    <h3>Ascent and drag</h3>
+    <p>A standalone one-dimensional model compares ascent behaviour and drag estimates against atmospheric models.</p>
+  </section>
+  <section>
+    <span class="feature-number">04</span>
+    <h3>Shared solver</h3>
+    <p>Incompressible projection and compressible finite-volume branches share geometry, dynamics, and output helpers.</p>
+  </section>
+</div>
+
+<h2 id="numerical-methods">Numerical methods</h2>
+
+<p>The incompressible branch uses semi-Lagrangian advection, iterative diffusion,
+and a pressure-projection step. The compressible branch advances conservative
+Euler variables with CFL-limited timesteps and HLLC or Rusanov interface fluxes.
+Directional boundary conditions keep the inlet and outlet tied to the changing
+rocket-frame freestream.</p>
+
+<p>For obstacle handling, the incompressible model reconstructs near-wall flow
+while the compressible model resets obstacle cells to wall-constrained
+thermodynamic states. These approaches are intended as transparent prototypes
+for visual and comparative study.</p>
+
+<h2 id="outputs">Outputs</h2>
+
+<p>Simulations can generate animated MP4 or GIF output, along with multi-panel
+visualisations for flow fields and thermodynamic quantities.</p>
+
+<h2 id="stack">Stack</h2>
+
+<ul class="tag-list tag-list-large">
+  <li>Python 3.10+</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li>
+  <li>Seaborn</li><li>FFmpeg</li>
+</ul>
+
+      <footer class="site-footer">Hosted on GitHub Pages <span>·</span> <a href="https://github.com/iancullinane06">GitHub</a></footer>
+    </main>
+  </div>
+</body>
+</html>

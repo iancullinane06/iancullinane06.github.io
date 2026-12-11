@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Ecolytix | Ian Cullinane</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Ecolytix" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Machine learning and geospatial image analysis for forestry and fire detection." />
+<meta name="twitter:description" property="og:description" content="Machine learning and geospatial image analysis for forestry and fire detection." />
+<link rel="canonical" href="http://localhost:4000/projects/ecolytix.html" />
+<meta property="og:url" content="http://localhost:4000/projects/ecolytix.html" />
+<meta property="og:site_name" content="Ian Cullinane" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Ecolytix" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Machine learning and geospatial image analysis for forestry and fire detection.","headline":"Ecolytix","url":"http://localhost:4000/projects/ecolytix.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <nav class="site-switcher" aria-label="Primary navigation">
+      <a href="/" aria-current="page">Projects</a>
+      <a href="/Notes/">Notes</a>
+      <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  
+
+  <div class="site-layout has-sidebar">
+    
+    <aside class="sidebar" aria-label="Project navigation">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects</h2>
+      <nav aria-label="Projects">
+        <ul class="nav-list">
+          
+          
+          <li><a href="/projects/ecolytix.html" aria-current="page">Ecolytix</a>
+            <ul class="page-toc" data-page-toc></ul>
+          </li>
+          
+          <li><a href="/projects/zenith.html">Zenith</a>
+            
+          </li>
+          
+          <li><a href="/projects/artemis-ii-simulations.html">Artemis II simulations</a>
+            
+          </li>
+          
+        </ul>
+      </nav>
+    </aside>
+    
+
+    <main id="main-content" class="main-content">
+      <div class="project-hero project-hero-ecolytix">
+  <p class="eyebrow">Machine learning · Geospatial analysis</p>
+  <h1>Ecolytix</h1>
+  <p class="project-lede">Environmental monitoring through multispectral imagery, semantic segmentation, and image classification.</p>
+  <div class="project-actions">
+    <a class="button button-primary" href="https://github.com/iancullinane06/EcoLytix">View repository <span aria-hidden="true">↗</span></a>
+    <span class="project-status">BT Young Scientist &amp; Technology Exhibition project</span>
+  </div>
+</div>
+
+<h2 id="overview">Overview</h2>
+
+<p>Ecolytix explores how machine-learning models can turn aerial and multispectral
+image data into practical environmental insight. The project has two main
+directions: locating plant species at pixel level and identifying images that
+contain forest fires.</p>
+
+<h2 id="capabilities">Capabilities</h2>
+
+<div class="feature-grid">
+  <section>
+    <span class="feature-number">01 /</span>
+    <h3>Species segmentation</h3>
+    <p>DeepLabV3+ experiments segment rhododendron from multispectral forestry scans and produce useful geographic masks.</p>
+  </section>
+  <section>
+    <span class="feature-number">02 /</span>
+    <h3>Forest-fire classification</h3>
+    <p>Fine-tuned ResNet-50 and ResNet-101 models classify the presence of forest fires, with experiments focused on reducing overfitting.</p>
+  </section>
+  <section>
+    <span class="feature-number">03 /</span>
+    <h3>Image alignment</h3>
+    <p>Feature alignment and mosaic workflows combine separate captures into more useful datasets and visual outputs.</p>
+  </section>
+  <section>
+    <span class="feature-number">04 /</span>
+    <h3>Geospatial output</h3>
+    <p>Rasterio, GeoPandas, Shapely, and Fiona support multispectral TIFF processing and shapefile generation.</p>
+  </section>
+</div>
+
+<h2 id="technical-approach">Technical approach</h2>
+
+<p>The segmentation work uses aerial imagery with six colour bands and evolves from
+early pixel-statistics experiments into model-based segmentation. The goal is
+not simply to label pixels, but to produce masks and geographic boundaries that
+can support forestry analysis.</p>
+
+<p>The classification side compares transfer-learning approaches for forest-fire
+recognition. Initial work used pretrained networks, while later development
+expanded the data pipeline and evaluated model behaviour beyond training
+accuracy.</p>
+
+<h2 id="stack">Stack</h2>
+
+<ul class="tag-list tag-list-large">
+  <li>Python</li><li>TensorFlow</li><li>Keras</li><li>PyTorch</li>
+  <li>OpenCV</li><li>Rasterio</li><li>GeoPandas</li><li>Shapely</li>
+</ul>
+
+<h2 id="project-direction">Project direction</h2>
+
+<p>Future work could improve fire detection through segmentation, strengthen
+evaluation across different image conditions, and package the most reliable
+analysis workflows into a focused desktop or web tool.</p>
+
+      <footer class="site-footer">Hosted on GitHub Pages <span>·</span> <a href="https://github.com/iancullinane06">GitHub</a></footer>
+    </main>
+  </div>
+</body>
+</html>
