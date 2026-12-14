@@ -89,7 +89,7 @@ $$
     \psi (x,y,z) = \left(\frac{2}{L}\right)^{3/2} \sin (k_x x)\sin (k_y y)\sin (k_z z)
 $$
 
-The leading factor here is a normalising factor such that $\int |\psi|^2 = 1$. Now we are going to impose that the particles must be inside of the box. This means that the wave equation must go to 0 at the boundaries of our cube ($x=0$,$x=L$,$y=0$,$y=L$,$z=0$,$z=L$). This occurs when
+The leading factor here is a normalising factor such that $\int | \psi | ^ 2 = 1$. Now we are going to impose that the particles must be inside of the box. This means that the wave equation must go to 0 at the boundaries of our cube ($x=0, \ x=L, \ y=0, \ y=L, \ z=0, \ z=L$). This occurs when
 
 $$
     k_x = \frac{n_x \pi}{L}, \: \: \: k_y = \frac{n_y \pi}{L}, \: \: \: k_z = \frac{n_z \pi}{L}
