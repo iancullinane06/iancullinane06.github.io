@@ -5,10 +5,10 @@ title: Thermodynamics notes
 
 # Thermodynamics notes
 
-This page separates Mark Kennedy's main lecture sequence from Ian Cullinane's supplemental thermodynamics notes.
+This page separates Mark Kennedy's main lecture sequence from my supplemental thermodynamics notes.
 
 <section aria-labelledby="my-thermo-notes">
-  <p class="eyebrow">Ian Cullinane's notes</p>
+  <p class="eyebrow">My notes</p>
   <h2 id="my-thermo-notes">Thermodynamics reference material</h2>
   <div class="notes-card-grid notes-card-grid-compact">
     <a class="notes-card notes-card-link" href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}">

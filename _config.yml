@@ -1,6 +1,6 @@
 theme: jekyll-theme-minimal
 title: Ian Cullinane
-description: Software projects in machine learning, computer vision, aerospace simulation, and scientific computing.
+description: A home for physics lecture notes, my reference material, and a few software projects.
 
 defaults:
   - scope:

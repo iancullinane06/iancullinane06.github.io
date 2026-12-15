@@ -7,7 +7,7 @@ title: Harmonic oscillators
 
 The harmonic oscillator is a model for any system whose restoring force is proportional to displacement and whose motion near a stable equilibrium is approximately linear. The same mathematics describes mass-spring systems, RLC circuits, small pendulum motion, molecular vibrations, resonators, filters, and control-system modes.
 
-<p class="notes-author-label">Ian Cullinane's mechanics notes</p>
+<p class="notes-author-label">My mechanics notes</p>
 
 ## Note sequence
 

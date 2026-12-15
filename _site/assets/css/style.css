@@ -435,19 +435,19 @@ input[type=search]::placeholder {
 }
 
 .home-hero {
-  padding: 4rem 0 3rem;
-  max-width: 750px;
+  padding: 3.5rem 0 2.5rem;
+  max-width: 720px;
 }
 
 .home-hero h1 {
-  font-size: clamp(2.7rem, 6vw, 4.7rem);
-  margin-bottom: 0.5em;
+  font-size: clamp(2.35rem, 5vw, 3.8rem);
+  margin-bottom: 0.45em;
 }
 
 .home-hero > p:not(.eyebrow) {
   color: var(--muted);
-  font-size: 1.15rem;
-  max-width: 620px;
+  font-size: 1.05rem;
+  max-width: 650px;
 }
 
 .hero-actions, .project-actions {
@@ -519,6 +519,10 @@ input[type=search]::placeholder {
   gap: 1rem;
 }
 
+.project-grid-quiet {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -537,6 +541,22 @@ input[type=search]::placeholder {
   border-color: var(--accent);
   transform: translateY(-4px);
   box-shadow: 0 18px 38px rgba(0, 0, 0, 0.2666666667);
+}
+
+.project-card-simple {
+  min-height: 220px;
+  padding: 1.3rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.project-card-simple:hover {
+  transform: none;
+  box-shadow: none;
+  background: var(--surface-raised);
+}
+
+.projects-section {
+  margin-top: 5rem;
 }
 
 .project-art {
@@ -604,7 +624,7 @@ input[type=search]::placeholder {
   font-size: 0.78rem;
 }
 
-.project-art-ecolytix {
+.project-art-windhover {
   background: radial-gradient(circle at 70% 35%, rgba(110, 231, 183, 0.2666666667) 0 8%, transparent 9%), linear-gradient(135deg, #0b241d, #102c38);
 }
 
@@ -847,7 +867,7 @@ input[type=search]::placeholder {
   border-bottom: 1px solid var(--border);
 }
 
-.project-hero-ecolytix {
+.project-hero-windhover {
   background: radial-gradient(circle at 88% 20%, rgba(92, 205, 184, 0.2), transparent 25%), linear-gradient(125deg, #0d211d, transparent 70%);
 }
 
@@ -1260,7 +1280,7 @@ input[type=search]::placeholder {
   .definitions-panel {
     top: 0;
   }
-  .project-grid {
+  .project-grid, .project-grid-quiet {
     grid-template-columns: 1fr;
   }
   .notes-card-grid, .lecture-card-grid {

@@ -13,10 +13,11 @@
   {% assign area = page.path | split: '/' | first %}
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Projects &amp; notes</span></span></a>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">IC</span><span>Ian Cullinane<span class="brand-subtitle">Notes &amp; projects</span></span></a>
     <nav class="site-switcher" aria-label="Primary navigation">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or area == 'projects' %} aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
       <a href="{{ '/Notes/' | relative_url }}"{% if area == 'Notes' or area == 'Thermo_notes' or area == 'Oscillator_notes' %} aria-current="page"{% endif %}>Notes</a>
+      {% if area == 'projects' %}<a href="{{ page.url | relative_url }}" aria-current="page">Projects</a>{% endif %}
       <a href="https://inkfish-labs.github.io">OctoPy <span aria-hidden="true">↗</span></a>
       <a href="https://github.com/iancullinane06">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
@@ -110,17 +111,17 @@
           {% for lecture in lectures %}
           <li><a href="{{ lecture.url | relative_url }}"{% if lecture.url == page.url %} aria-current="page"{% endif %}>{{ lecture.name | remove: '.md' | replace: '_', ' ' }}</a></li>
           {% endfor %}
-          <li class="nav-section-label">Ian Cullinane's notes</li>
+          <li class="nav-section-label">My notes</li>
           <li><a href="{{ '/Thermo_notes/Thermodynamic_Cycles.html' | relative_url }}"{% if page.name == 'Thermodynamic_Cycles.md' %} aria-current="page"{% endif %}>Thermodynamic cycles</a></li>
           <li><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}"{% if page.name == 'Thermodynamics_Quick_Reference.md' %} aria-current="page"{% endif %}>Complete reference</a></li>
-          <li class="nav-section-label">Ian Cullinane's mechanics</li>
+          <li class="nav-section-label">My mechanics notes</li>
           <li><a href="{{ '/Oscillator_notes/' | relative_url }}">Harmonic oscillators</a></li>
         </ul>
       </nav>
     </aside>
     {% elsif area == 'Oscillator_notes' %}
     <aside class="sidebar" aria-label="Harmonic oscillator navigation">
-      <p class="eyebrow">Ian Cullinane's notes</p>
+      <p class="eyebrow">My notes</p>
       <h2>Harmonic oscillators</h2>
       <nav aria-label="Oscillator notes">
         <ul class="nav-list">

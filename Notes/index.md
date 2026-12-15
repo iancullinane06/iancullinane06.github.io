@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Physics notes
+title: Notes
 ---
 
-# Physics notes and reference material
+# Notes and reference material
 
-Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics notes as separate collections.
+This site primarily hosts Mark Kennedy's physics lecture notes, with a few of my own references collected alongside them.
 
 <section aria-labelledby="mark-kennedy-notes">
   <div class="section-heading notes-section-heading">
@@ -27,7 +27,7 @@ Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics
 <section aria-labelledby="ian-notes">
   <div class="section-heading notes-section-heading">
     <div>
-      <p class="eyebrow">Ian Cullinane's notes</p>
+      <p class="eyebrow">My notes</p>
       <h2 id="ian-notes">My notes</h2>
     </div>
     <p>My supporting references, grouped by subject.</p>
@@ -45,7 +45,7 @@ Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics
 
     <article class="notes-card">
       <span class="notes-card-author">Thermodynamics</span>
-      <h3>Ian's thermodynamics notes</h3>
+      <h3>My thermodynamics notes</h3>
       <p>Compact concepts and equations alongside a focused treatment of ideal thermodynamic cycles.</p>
       <ul class="notes-card-links">
         <li><a href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}">Concepts &amp; equations <span aria-hidden="true">→</span></a></li>
@@ -55,7 +55,7 @@ Browse the lecture material and Ian Cullinane's own thermodynamics and mechanics
 
     <article class="notes-card">
       <span class="notes-card-author">Mechanics</span>
-      <h3>Ian's mechanics notes</h3>
+      <h3>My mechanics notes</h3>
       <p>A mechanical and electrical treatment of free, damped, and forced oscillations, with Laplace transforms and impedance.</p>
       <ul class="notes-card-links">
         <li><a href="{{ '/Oscillator_notes/' | relative_url }}">Browse mechanics notes <span aria-hidden="true">→</span></a></li>

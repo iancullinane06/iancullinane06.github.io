@@ -1,101 +1,100 @@
 ---
-title: Projects
+title: Notes and projects
 ---
 
 <div class="home-hero">
-  <p class="eyebrow">Software, simulation &amp; machine learning</p>
-  <h1>Projects at the edge<br>of research and code.</h1>
-  <p>I build interactive tools and simulations for environmental monitoring, aerospace visualisation, and fluid dynamics.</p>
+  <p class="eyebrow">Notes and reference material</p>
+  <h1>A place to keep useful notes.</h1>
+  <p>This site mainly hosts Mark Kennedy's physics notes, alongside a small collection of my own references. A few personal projects are collected below.</p>
   <div class="hero-actions">
-    <a class="button button-primary" href="{{ '/projects/ecolytix.html' | relative_url }}">Explore projects</a>
-    <a class="button" href="https://github.com/iancullinane06">GitHub profile <span aria-hidden="true">↗</span></a>
+    <a class="button button-primary" href="{{ '/Thermo_notes/' | relative_url }}">Browse Mark Kennedy's notes</a>
+    <a class="button" href="{{ '/Notes/' | relative_url }}">View all notes <span aria-hidden="true">→</span></a>
   </div>
 </div>
 
-<section aria-labelledby="featured-projects">
+<section aria-labelledby="notes-overview">
   <div class="section-heading">
     <div>
-      <p class="eyebrow">Selected work</p>
-      <h2 id="featured-projects">Featured projects</h2>
+      <p class="eyebrow">Notes</p>
+      <h2 id="notes-overview">Start with the collections</h2>
     </div>
-    <p>Experiments that turn physical systems and image data into usable software.</p>
+    <p>Lecture material first, with supporting references organised by subject.</p>
   </div>
 
-  <div class="project-grid">
-  <a class="project-card project-card-ecolytix" href="{{ '/projects/ecolytix.html' | relative_url }}">
-    <div class="project-art project-art-ecolytix" aria-hidden="true">
-      <span class="art-grid"></span><span class="art-orbit"></span><span class="art-signal"></span>
-    </div>
-    <span class="project-type">Machine learning · Geospatial</span>
-    <h2>Ecolytix</h2>
-    <p>Multispectral image analysis for identifying invasive plant species and detecting forest fires.</p>
-    <ul class="tag-list" aria-label="Technologies">
-      <li>Python</li><li>TensorFlow</li><li>GeoPandas</li>
-    </ul>
-    <strong>View project <span aria-hidden="true">→</span></strong>
-  </a>
+  <div class="notes-card-grid">
+    <a class="notes-feature-card" href="{{ '/Thermo_notes/' | relative_url }}">
+      <span class="notes-card-author">Mark Kennedy · Lectures 1–23</span>
+      <h3>Thermodynamics and statistical mechanics</h3>
+      <p>The main numbered lecture sequence, with searchable topics from thermodynamic laws and gases to phase transitions and blackbody radiation.</p>
+      <strong>Browse the lectures <span aria-hidden="true">→</span></strong>
+    </a>
 
-  <a class="project-card project-card-zenith" href="{{ '/projects/zenith.html' | relative_url }}">
-    <div class="project-art project-art-zenith" aria-hidden="true">
-      <span class="art-wireframe"></span><span class="art-hand">＋</span><span class="art-ring"></span>
-    </div>
-    <span class="project-type">Computer vision · 3D interaction</span>
-    <h2>Zenith</h2>
-    <p>A hand-controlled 3D viewer for inspecting STL meshes and OpenRocket rocket designs.</p>
-    <ul class="tag-list" aria-label="Technologies">
-      <li>Python</li><li>MediaPipe</li><li>VTK</li>
-    </ul>
-    <strong>View project <span aria-hidden="true">→</span></strong>
-  </a>
+    <a class="notes-card notes-card-link" href="{{ '/Notes/Multivariable_Calculus_Quick_Reference.html' | relative_url }}">
+      <span class="notes-card-author">My notes · Mathematics</span>
+      <h3>Multivariable calculus</h3>
+      <p>A quick reference for derivatives, optimisation, integration, coordinate changes, and vector-calculus theorems.</p>
+      <strong>Open the reference <span aria-hidden="true">→</span></strong>
+    </a>
 
-  <a class="project-card project-card-artemis" href="{{ '/projects/artemis-ii-simulations.html' | relative_url }}">
-    <div class="project-art project-art-artemis" aria-hidden="true">
-      <span class="art-flow"></span><span class="art-rocket"></span><span class="art-wave"></span>
-    </div>
-    <span class="project-type">CFD · Aerospace simulation</span>
-    <h2>Artemis II simulations</h2>
-    <p>Rocket-frame flow, nozzle, and ascent models exploring drag, wakes, and compressible effects.</p>
-    <ul class="tag-list" aria-label="Technologies">
-      <li>Python</li><li>NumPy</li><li>SciPy</li>
-    </ul>
-    <strong>View project <span aria-hidden="true">→</span></strong>
-  </a>
+    <a class="notes-card notes-card-link" href="{{ '/Thermo_notes/Thermodynamics_Quick_Reference.html' | relative_url }}">
+      <span class="notes-card-author">My notes · Thermodynamics</span>
+      <h3>Concepts and equations</h3>
+      <p>A condensed reference for the thermodynamics course, including definitions, sign conventions, cycles, and statistical mechanics.</p>
+      <strong>Open the reference <span aria-hidden="true">→</span></strong>
+    </a>
 
-  <a class="project-card project-card-octopy" href="https://inkfish-labs.github.io">
-    <div class="project-art project-art-octopy" aria-hidden="true">
-      <span class="art-chart"></span><span class="art-plot-point point-one"></span><span class="art-plot-point point-two"></span><span class="art-plot-point point-three"></span>
-    </div>
-    <span class="project-type">Scientific Python toolkit</span>
-    <h2>OctoPy</h2>
-    <p>Documentation and examples for measurements, fitting, uncertainty, and scientific plotting.</p>
-    <ul class="tag-list" aria-label="Technologies">
-      <li>Python</li><li>NumPy</li><li>Matplotlib</li>
-    </ul>
-    <strong>Visit project site <span aria-hidden="true">↗</span></strong>
-  </a>
-
-  <a class="project-card project-card-wikipedia" href="https://better-wikipedia.github.io">
-    <div class="project-art project-art-wikipedia" aria-hidden="true">
-      <span class="art-wikipedia-globe">W</span>
-      <span class="art-wikipedia-card art-wikipedia-card-one"></span>
-      <span class="art-wikipedia-card art-wikipedia-card-two"></span>
-    </div>
-    <span class="project-type">Web application · Knowledge</span>
-    <h2>Better Wikipedia</h2>
-    <p>A cleaner, more focused interface for reading Wikipedia and exploring related topics.</p>
-    <ul class="tag-list" aria-label="Project links">
-      <li>Wikipedia</li><li>Web</li><li>Reading experience</li>
-    </ul>
-    <strong>Visit better-wikipedia.github.io <span aria-hidden="true">↗</span></strong>
-  </a>
+    <a class="notes-card notes-card-link" href="{{ '/Oscillator_notes/' | relative_url }}">
+      <span class="notes-card-author">My notes · Mechanics</span>
+      <h3>Harmonic oscillators</h3>
+      <p>Free, damped, and forced systems, Laplace transforms, transfer functions, and electrical-mechanical analogies.</p>
+      <strong>Browse the notes <span aria-hidden="true">→</span></strong>
+    </a>
   </div>
 </section>
 
-<section class="notes-callout" aria-labelledby="notes-title">
-  <div>
-    <p class="eyebrow">On the side</p>
-    <h2 id="notes-title">Notes &amp; reference material</h2>
-    <p>Mark Kennedy's lecture series alongside Ian Cullinane's thermodynamics and mechanics notes.</p>
+<section class="projects-section" aria-labelledby="projects-title">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Selected projects</p>
+      <h2 id="projects-title">A few things I am working on</h2>
+    </div>
+    <p>Small software and simulation projects, kept here for reference.</p>
   </div>
-  <a class="button" href="{{ '/Notes/' | relative_url }}">Browse notes <span aria-hidden="true">→</span></a>
+
+  <div class="project-grid project-grid-quiet">
+    <a class="project-card project-card-simple" href="{{ '/projects/windhover.html' | relative_url }}">
+      <span class="project-type">Machine learning · Geospatial</span>
+      <h2>Windhover</h2>
+      <p>Experiments with multispectral image analysis for invasive species and forest-fire detection.</p>
+      <strong>Project notes <span aria-hidden="true">→</span></strong>
+    </a>
+
+    <a class="project-card project-card-simple" href="{{ '/projects/zenith.html' | relative_url }}">
+      <span class="project-type">Computer vision · 3D</span>
+      <h2>Zenith</h2>
+      <p>A hand-controlled viewer for STL meshes and OpenRocket designs.</p>
+      <strong>Project notes <span aria-hidden="true">→</span></strong>
+    </a>
+
+    <a class="project-card project-card-simple" href="{{ '/projects/artemis-ii-simulations.html' | relative_url }}">
+      <span class="project-type">CFD · Aerospace</span>
+      <h2>Artemis II simulations</h2>
+      <p>Python models for rocket flow, nozzle behaviour, and ascent.</p>
+      <strong>Project notes <span aria-hidden="true">→</span></strong>
+    </a>
+
+    <a class="project-card project-card-simple" href="https://inkfish-labs.github.io">
+      <span class="project-type">Scientific Python</span>
+      <h2>OctoPy</h2>
+      <p>Reference material for measurements, fitting, uncertainty, and plotting.</p>
+      <strong>Visit project <span aria-hidden="true">↗</span></strong>
+    </a>
+
+    <a class="project-card project-card-simple" href="https://better-wikipedia.github.io">
+      <span class="project-type">Web application</span>
+      <h2>Better Wikipedia</h2>
+      <p>A quieter interface for reading Wikipedia and following related topics.</p>
+      <strong>Visit project <span aria-hidden="true">↗</span></strong>
+    </a>
+  </div>
 </section>

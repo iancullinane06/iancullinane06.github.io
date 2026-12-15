@@ -1,24 +1,24 @@
 ---
 layout: default
-title: Ecolytix
-nav_title: Ecolytix
+title: Windhover
+nav_title: Windhover
 nav_order: 1
 description: Machine learning and geospatial image analysis for forestry and fire detection.
 ---
 
-<div class="project-hero project-hero-ecolytix">
+<div class="project-hero project-hero-windhover">
   <p class="eyebrow">Machine learning · Geospatial analysis</p>
-  <h1>Ecolytix</h1>
+  <h1>Windhover</h1>
   <p class="project-lede">Environmental monitoring through multispectral imagery, semantic segmentation, and image classification.</p>
   <div class="project-actions">
-    <a class="button button-primary" href="https://github.com/iancullinane06/EcoLytix">View repository <span aria-hidden="true">↗</span></a>
+    <a class="button button-primary" href="https://windhover.tech">Visit windhover.tech <span aria-hidden="true">↗</span></a>
     <span class="project-status">BT Young Scientist &amp; Technology Exhibition project</span>
   </div>
 </div>
 
 ## Overview
 
-Ecolytix explores how machine-learning models can turn aerial and multispectral
+Windhover explores how machine-learning models can turn aerial and multispectral
 image data into practical environmental insight. The project has two main
 directions: locating plant species at pixel level and identifying images that
 contain forest fires.
